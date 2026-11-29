@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "HTML run preview",
-    "description": "Adds a Run button in the header bar next to Copy on HTML code blocks in Chat. Clicking Run opens the right sidebar and renders the HTML immediately in a sandboxed iframe without access to the Harness origin. Supports live updates while streaming, desktop/mobile viewport switching, copy, download, and re-run. Disabling the plugin removes the Run buttons and preview tab."
+    "description": "Restores the DeepSeek web-app experience: adds a Run button in the header bar next to Copy on HTML code blocks in Chat. Clicking Run opens the right sidebar and renders the HTML immediately in a sandboxed iframe without access to the Harness origin. Supports live updates while streaming, desktop/mobile viewport switching, copy, download, and re-run. Disabling the plugin removes the Run buttons and preview tab."
   }
 }

@@ -1,8 +1,8 @@
 {
   "name": "dsh-html-run-preview",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "module",
-  "description": "Adds a Run button next to Copy on HTML code blocks in Chat and previews rendered HTML live in the right sidebar.",
+  "description": "Restores the DeepSeek web-app experience: adds a Run button next to Copy on HTML code blocks in Chat and previews rendered HTML live in the right sidebar.",
   "keywords": [
     "deepseek-harness",
     "dsh",
