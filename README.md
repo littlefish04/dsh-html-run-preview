@@ -1,27 +1,31 @@
 # dsh-html-run-preview
 
-A DeepSeek Harness (DSH) Web UI plugin that adds a **Run** (`运行`) button to HTML (`html` / `htm`) code blocks in Chat—aligned in the same header row as the Copy button—and previews the rendered HTML live in the right sidebar.
+一个 DeepSeek Harness（DSH）Web UI 插件：在聊天界面的 `html` / `htm` 代码块顶部操作栏（与「复制」按钮同一排）添加「**运行**」按钮，点击后即可在右侧边栏即时预览 HTML 运行结果。
 
-## Features
+## 功能特性
 
-- Adds a **Run** (`运行`) button to the top-right action bar of `html` and `htm` fenced code blocks in Chat, right beside the Wrap and Copy buttons.
-- Opens a dedicated **HTML Preview** (`HTML 预览`) tab in the right sidebar on click and immediately renders the HTML in a sandboxed `iframe` (`sandbox="allow-scripts allow-forms allow-modals"`, isolated without `allow-same-origin`).
-- Updates live (debounced) if clicked while an HTML block is still streaming, and flushes immediately when streaming completes.
-- Includes quick toolbar controls inside the preview tab: Desktop / Mobile (`375px`) viewport toggle, Copy HTML, Download `.html`, and Re-run.
-- Adapts automatically to DSH light/dark themes and English / Chinese (`en` / `zh`) locales.
+- **与复制按钮同排的运行入口**：自动识别聊天中的 `html` / `htm` 代码块，在右上角操作栏（换行、复制按钮旁）嵌入「运行」按钮。
+- **右侧边栏即时预览**：点击后自动展开并聚焦右侧边栏的「HTML 预览」标签页，通过独立沙箱 `iframe`（`sandbox="allow-scripts allow-forms allow-modals"`，不赋予 `allow-same-origin`）实时渲染 HTML、CSS 与 JavaScript，确保无法访问 Harness 主页面权限。
+- **流式生成实时同步**：如果在代码块仍在生成时点击运行，内容会自动防抖刷新，并在生成完成时立即更新为最终版本。
+- **实用预览工具栏**：支持**桌面 / 移动端（375px）视口切换**、**复制 HTML 源码**、**下载 `.html` 文件**以及**重新运行**（支持绑定标签页刷新快捷键）。
+- **原生主题与双语适配**：自动适配 DSH 明暗主题与中英文界面语言。
 
-## Installation
+## 安装方式
 
-### From npm
-
-```sh
-dsh plugin --profile <your-profile> add dsh-html-run-preview
-```
-
-Or install directly inside the DSH Web GUI under **Plugins** → **Add plugin**.
-
-### From GitHub
+### 通过 npm 安装
 
 ```sh
-dsh plugin --profile <your-profile> add github:littlefish04/dsh-html-run-preview
+dsh plugin --profile <你的profile名称> add dsh-html-run-preview
 ```
+
+也可以直接在 DSH Web 界面的 **插件（Plugins）** → **添加插件（Add plugin）** 中输入包名 `dsh-html-run-preview` 安装。
+
+### 通过 GitHub 安装
+
+```sh
+dsh plugin --profile <你的profile名称> add github:littlefish04/dsh-html-run-preview
+```
+
+## 开源协议
+
+[MIT](./LICENSE)
